@@ -1,0 +1,25 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.kw.zonestrobe'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.kw.zonestrobe"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation "androidx.core:core:1.13.1"
+    implementation "org.osmdroid:osmdroid-android:6.1.18"
+    testImplementation "junit:junit:4.13.2"
+    // Real org.json impl for JVM unit tests only — Android's platform org.json is a
+    // compile-only stub that throws on the host JVM. Must stay testImplementation-only:
+    // adding it to `implementation` would duplicate-class against the on-device org.json.
+    testImplementation "org.json:json:20231013"
+}
