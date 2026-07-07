@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ZoneStrobe</string>
+    <string name="svc_desc">Reads visible offer text from the Dasher app to flash a zone-fit indicator. Advisory only — never taps or accepts/declines. Local only; nothing is transmitted except pickup-name lookups to OpenStreetMap Nominatim.</string>
+</resources>
